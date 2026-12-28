@@ -1,0 +1,1 @@
+(()=>{"use strict";{let t=document.getElementById("cart"),e=document.querySelector(".cart"),c=document.querySelector(".cart-close");t.addEventListener("click",()=>{e.style.display="flex"}),c.addEventListener("click",()=>{e.style.display=""})}console.log(document.getElementById("cart"))})();
